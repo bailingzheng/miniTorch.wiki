@@ -48,6 +48,8 @@
     - troubles accumulate in propagation
     - exploding/vanishing signals
     - xavier initialization: n_d * Var(W_d) = 1
+    - normalization based on analytical derivation
+    - valid only at the beginning of the training
 * network initialization for ReLU (2015): [Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification](https://arxiv.org/abs/1502.01852)
     - kaiming initialization: 1/2 * n_d * Var(W_d) = 1
     - train VGG
@@ -59,6 +61,14 @@
     - rich design space for compute/accuracy trade off
     - break initialization assumptions
     - motivate normalization methods
+* Normalization modules (2015): [Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift](https://arxiv.org/abs/1502.03167)
+    - keep signals normalized throughout the training
+    - batch norm, layer norm, instance norm, group norm
+    - enable models that are otherwise not trainable
+    - speed up convergence
+    - improve accuracy
+
+
 
 
 
