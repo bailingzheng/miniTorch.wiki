@@ -68,15 +68,33 @@
     - accuracy degrades after 20 layers
     - simple component: identity shortcut
     - deep learning gets way deeper
+
+# Sequence Modeling
+
 * RNN (2016): [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation] (https://arxiv.org/abs/1609.08144)
     - recurrent neural nets have loops
     - unfold in time
     - RNN = local connections + temporal weight sharing
     - stack LSTM units
     - going deep with residual connections
-
-
-* 
+* CNN (2016): [WaveNet: A Generative Model for Raw Audio]()
+    - conv along 1d sequence
+    - deeper for longer context
+    - causal conv with dilation
+    - going deep with residual connections
+* Attention (2017): [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+    - every node can every other node
+    - attention is parameter free
+    - parameter layers are feed-forward: Q, K, V projections and MLP block
+    - going deep: LayerNorm and residual connections
+* AlphaFold (2021): Highly accurate protein structure prediction with AlphaFold
+    - representation learning for protein folding
+    - amino acid sequences -> protein structures
+    - 48 transformer blocks
+* ViT (2020): [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929)
+    - sequences of image patches
+    - transformers on patches
+    
 
 
 
