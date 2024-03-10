@@ -73,7 +73,7 @@ Learning Deep Representations, Kaiming He, 2024 (https://youtu.be/D_jt-xO_RmI?fe
 
 # Sequence Modeling
 
-* RNN (2016): [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation] (https://arxiv.org/abs/1609.08144)
+* RNN (2016): [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation](https://arxiv.org/abs/1609.08144)
     - recurrent neural nets have loops
     - unfold in time
     - RNN = local connections + temporal weight sharing
