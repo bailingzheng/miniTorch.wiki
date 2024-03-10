@@ -68,6 +68,15 @@
     - accuracy degrades after 20 layers
     - simple component: identity shortcut
     - deep learning gets way deeper
+* RNN (2016): [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation] (https://arxiv.org/abs/1609.08144)
+    - recurrent neural nets have loops
+    - unfold in time
+    - RNN = local connections + temporal weight sharing
+    - stack LSTM units
+    - going deep with residual connections
+
+
+* 
 
 
 
