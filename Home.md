@@ -36,7 +36,12 @@
     - the single most important discovery in DL revolution
     - pre-train on large scale data & fine tune on small scale data
     - enable DL on small datasets
-    - 
-    - 
+* VGG (2014): [Very Deep Convolutional Networks for Large-Scale Image Recognition](https://arxiv.org/abs/1409.1556)
+    - simple, highly modularized design
+    - only 3x3 conv
+    - stack the same modules
+    - up to 19 layers
+    - clear evidence: deeper is better
+
 
 
