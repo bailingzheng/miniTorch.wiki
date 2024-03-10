@@ -30,6 +30,13 @@
     - deeper: higher level abstraction
     - wider (more channels): richer set of features
     - ReLU 
-
+* Visualizing ConvNet (2013): [Visualizing and Understanding Convolutional Networks](https://arxiv.org/abs/1311.2901)
+    - to find what input can produce the feature
+* Deep representations are transferrable: [DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition](https://arxiv.org/abs/1310.1531), [CNN Features off-the-shelf: an Astounding Baseline for Recognition](https://arxiv.org/abs/1403.6382)
+    - the single most important discovery in DL revolution
+    - pre-train on large scale data & fine tune on small scale data
+    - enable DL on small datasets
+    - 
+    - 
 
 
