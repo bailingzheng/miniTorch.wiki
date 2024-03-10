@@ -17,11 +17,8 @@
     - pooling
     - fully connected layer
     - train by back prop
-* convolution = local connections + spatial weight sharing
-* pooling
-    - sub-sampling: produce small feature map
-    - achieve local invariance
-    - more abstract representation
+    - convolution = local connections + spatial weight sharing
+    - pooling: produce small feature map; achieve local invariance
 * AlexNet(2012): ImageNet classification with deep convolutional neural networks
     - data scaling: 1.28m images, 1k classes
     - model scaling: 6m parameters
