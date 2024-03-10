@@ -87,14 +87,13 @@
     - attention is parameter free
     - parameter layers are feed-forward: Q, K, V projections and MLP block
     - going deep: LayerNorm and residual connections
+* ViT (2020): [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929)
+    - sequences of image patches
+    - transformers on patches
 * AlphaFold (2021): Highly accurate protein structure prediction with AlphaFold
     - representation learning for protein folding
     - amino acid sequences -> protein structures
     - 48 transformer blocks
-* ViT (2020): [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929)
-    - sequences of image patches
-    - transformers on patches
-    
 
 
 
