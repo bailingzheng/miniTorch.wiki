@@ -52,6 +52,15 @@
     - kaiming initialization: 1/2 * n_d * Var(W_d) = 1
     - train VGG
 * GoogLeNet/Inception (2015): [Going Deeper with Convolutions](https://arxiv.org/abs/1409.4842)
+    - deep and economical convNets
+    - multiple branches
+    - 1x1 bottleneck: dimension reduction
+    - 1x1 shortcut: shallower branch
+    - rich design space for compute/accuracy trade off
+    - break initialization assumptions
+    - motivate normalization methods
+
+
 
 
 
