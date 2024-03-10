@@ -54,7 +54,7 @@
     - deep and economical convNets
     - multiple branches
     - 1x1 bottleneck: dimension reduction
-    - 1x1 shortcut: shallower branch
+    - 1x1 shortcut
     - rich design space for compute/accuracy trade off
     - break initialization assumptions
     - motivate normalization methods
@@ -64,6 +64,11 @@
     - enable models that are otherwise not trainable
     - speed up convergence
     - improve accuracy
+* ResNet (2015): [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
+    - accuracy degrades after 20 layers
+    - simple component: identity shortcut
+    - deep learning gets way deeper
+
 
 
 
