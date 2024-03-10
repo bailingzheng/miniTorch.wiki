@@ -39,9 +39,21 @@
 * VGG (2014): [Very Deep Convolutional Networks for Large-Scale Image Recognition](https://arxiv.org/abs/1409.1556)
     - simple, highly modularized design
     - only 3x3 conv
+    - simple rules of setting channels
     - stack the same modules
     - up to 19 layers
     - clear evidence: deeper is better
+    - stage wise training
+* network initialization (2010): Understanding the difficulty of training deep feedforward neural networks
+    - troubles accumulate in propagation
+    - exploding/vanishing signals
+    - xavier initialization: n_d * Var(W_d) = 1
+* network initialization for ReLU (2015): [Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification](https://arxiv.org/abs/1502.01852)
+    - kaiming initialization: 1/2 * n_d * Var(W_d) = 1
+    - train VGG
+* GoogLeNet/Inception (2015): [Going Deeper with Convolutions](https://arxiv.org/abs/1409.4842)
+
+
 
 
 
