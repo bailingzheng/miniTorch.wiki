@@ -1,3 +1,5 @@
+Learning Deep Representations (https://youtu.be/D_jt-xO_RmI?feature=shared)
+
 # Deep learning is representation learning
 
 * represent raw data to solve complex problems
