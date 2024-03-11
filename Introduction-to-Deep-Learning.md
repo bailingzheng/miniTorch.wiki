@@ -1,4 +1,4 @@
-Philip Isola, 2024 (https://youtu.be/UEJqxSVtfY0?feature=shared)
+Phillip Isola, 2024 (https://youtu.be/UEJqxSVtfY0?feature=shared)
 
 # Basic formulation
 
