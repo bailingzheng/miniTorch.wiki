@@ -20,10 +20,10 @@ Approximating a univariate function with an MLP:
 2. Use ReLU to build continuous approximation to indicator functions. (takes two layers)
 3. Combine linearly such approx indicator functions using layer 3.
  
-Question: 2-layer networks can approximate all functions. Why make it deeper?
+Question: 2-layer networks can approximate all functions. Why make it deeper? \
 Answer: works better in practice. In theory, some functions can be approximated much more efficiently with deeper nets.
 
-Question: is it better to add width or depth?
+Question: is it better to add width or depth? \
 Answer: ReLU nets are piece wise linear. The more neurons they have, the more separate pieces they can have, and the more "wiggly" functions they can fit. The number of linear pieces increase: linearly with width, and exponentially with depth.
 
 
