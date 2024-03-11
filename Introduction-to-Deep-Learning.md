@@ -26,6 +26,13 @@ Answer: works better in practice. In theory, some functions can be approximated 
 Question: is it better to add width or depth? \
 Answer: ReLU nets are piece wise linear. The more neurons they have, the more separate pieces they can have, and the more "wiggly" functions they can fit. The number of linear pieces increase: linearly with width, and exponentially with depth.
 
+Question: why do deep nets generalize? \
+Answer: (the simplicity hypothesis) deep nets learn simple functions that generalize.
+
+# Summary 3
+
+* Deeper nets can approximate more complex functions (exponential advantage of depth).
+* Deep nets generalize because they learn simple functions that fit the data.
 
 
 
