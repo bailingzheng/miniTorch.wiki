@@ -12,19 +12,19 @@ Philip Isola, 2024 (https://youtu.be/UEJqxSVtfY0?feature=shared)
 * The common motif of almost all deep nets is:
 linear -> nonlinearity -> linear -> nonlinearity -> ...
 
-Question: what class of functions can we express with deep nets? 
-Answer: Everything (that's continuous)
+* Question: what class of functions can we express with deep nets? 
+* Answer: Everything (that's continuous)
 
 Approximating a univariate function with an MLP:
 1. Approximate univariate continuous functions by indicator functions.
 2. Use ReLU to build continuous approximation to indicator functions. (takes two layers)
 3. Combine linearly such approx indicator functions using layer 3.
  
-Question: 2-layer networks can approximate all functions. Why make it deeper?
-Answer: works better in practice. In theory, some functions can be approximated much more efficiently with deeper nets.
+* Question: 2-layer networks can approximate all functions. Why make it deeper?
+* Answer: works better in practice. In theory, some functions can be approximated much more efficiently with deeper nets.
 
-Question: is it better to add width or depth?
-Answer: ReLU nets are piece wise linear. The more neurons they have, the more separate pieces they can have, and the more "wiggly" functions they can fit. The number of linear pieces increase: linearly with width, and exponentially with depth.
+* Question: is it better to add width or depth?
+* Answer: ReLU nets are piece wise linear. The more neurons they have, the more separate pieces they can have, and the more "wiggly" functions they can fit. The number of linear pieces increase: linearly with width, and exponentially with depth.
 
 
 
