@@ -1,16 +1,18 @@
 Philip Isola, 2024 (https://youtu.be/UEJqxSVtfY0?feature=shared)
 
-# Summary 1
+# Basic formulation
 
 * Deep nets are compositions of simple functions.
 * They are trained with gradient descent.
 * The most important parameter you must tune is learning rate.
 
-# Summary 2
+# Layer types
 
 * The two main layer types in deep nets are linear layer and point-wise nonlinearity. 
 * The common motif of almost all deep nets is:
 linear -> nonlinearity -> linear -> nonlinearity -> ...
+
+# Approximation and generalization theory
 
 Question: what class of functions can we express with deep nets? \
 Answer: Everything (that's continuous)
@@ -29,10 +31,6 @@ Answer: ReLU nets are piece wise linear. The more neurons they have, the more se
 Question: why do deep nets generalize? \
 Answer: (the simplicity hypothesis) deep nets learn simple functions that generalize.
 
-# Summary 3
-
-* Deeper nets can approximate more complex functions (exponential advantage of depth).
-* Deep nets generalize because they learn simple functions that fit the data.
 
 
 
