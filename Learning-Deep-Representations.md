@@ -18,7 +18,7 @@ Kaiming He, 2024 (https://youtu.be/D_jt-xO_RmI?feature=shared)
     - pooling: produce small feature map; achieve local invariance
     - fully connected layer
     - train by back prop
-* AlexNet(2012): ImageNet classification with deep convolutional neural networks
+* AlexNet(2012): [ImageNet classification with deep convolutional neural networks](https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)
     - data scaling: 1.28m images, 1k classes
     - model scaling: 6m parameters
     - reduce overfitting: data augmentation, dropout
