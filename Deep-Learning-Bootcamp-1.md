@@ -1,3 +1,5 @@
+Introduction to Deep Learning \
+
 Phillip Isola, 2024 (https://youtu.be/UEJqxSVtfY0?feature=shared)
 
 # Basic formulation
